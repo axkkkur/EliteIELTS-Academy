@@ -59,7 +59,7 @@ ielts-react-homepage/
 
 1. **Clone or Download the Project**
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/axkkkur/EliteIELTS-Academy
    cd ielts-react-homepage
    ```
 
